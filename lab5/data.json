@@ -1,0 +1,46 @@
+{
+  "/styleIcons": {
+    "get": {
+      "data": [
+        {
+          "id": 1,
+          "title": "Сумка Sicily",
+          "collection": "Основная линия",
+          "material": "Кожа теленка",
+          "price": "150 000 руб."
+        },
+        {
+          "id": 2,
+          "title": "Платье с леопардовым принтом",
+          "collection": "Осень/Зима",
+          "material": "Шелк",
+          "price": "220 000 руб."
+        },
+        {
+          "id": 3,
+          "title": "Кроссовки Portofino",
+          "collection": "Спорт-шик",
+          "material": "Натуральная кожа",
+          "price": "65 000 руб."
+        },
+        {
+          "id": 4,
+          "title": "Очки Devotion",
+          "collection": "Аксессуары",
+          "material": "Ацетат",
+          "price": "45 000 руб."
+        }
+      ]
+    }
+  },
+  "/submissions": {
+    "get": {
+      "data": []
+    },
+    "post": {
+      "data": {
+        "status": "ok"
+      }
+    }
+  }
+}
